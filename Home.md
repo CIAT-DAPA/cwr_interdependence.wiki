@@ -1,4 +1,4 @@
-Welcome to the occurrencesvalidation wiki!
+Welcome to the interdependence wiki!
 
 This project is developed by the CIAT ([Centro Internacional de Agricultura Tropical/International Center for Tropical Agriculture](http://ciat.cgiar.org/)) Crop Wild Relatives team 
 
