@@ -1,0 +1,1 @@
+![Logo](https://github.com/CIAT-DAPA/cwr_interdependence/blob/master/wiki/logo.png)
