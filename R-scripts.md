@@ -1,0 +1,1 @@
+Through these folders you can run an interdependence analysis using flow's information related to calories, protein, fat and food weight. Flows have an origin and a destiny, in our case are 23 regions. Inside each flow, you can add more information about, for example food composition in each flow.
