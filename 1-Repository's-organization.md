@@ -9,3 +9,5 @@ This folder contains all script files and data to generate the [data file](https
 It is a website that allow visualize all information
 
 ## wiki
+
+This folder contains some files necessary for the wiki
