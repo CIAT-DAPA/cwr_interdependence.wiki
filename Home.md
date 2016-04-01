@@ -4,7 +4,7 @@ This project is developed by the CIAT ([Centro Internacional de Agricultura Trop
 
 ## Index
 
-* [1 Repository's organization]()
+* [1 Repository's organization](https://github.com/CIAT-DAPA/cwr_interdependence/wiki/1-Repository's-organization)
 * [2 Web App](https://github.com/CIAT-DAPA/cwr_interdependence/wiki/2-Web-App)
 * [3 R Script]()
 * [4 Data](https://github.com/CIAT-DAPA/cwr_interdependence/wiki/4-Data)
