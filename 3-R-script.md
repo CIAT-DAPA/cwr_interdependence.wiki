@@ -2,7 +2,7 @@ This folder contains R code used to identify primary regions of diversity. Each 
 
 The content of this folder as follow:
 
-[**_food_supplies**](): it contains the main inputs for doing an interchange analysis and create the inputs needed to do interdependence analysis for Food supplies. Its measurements are calories, fat, food weight and protein.
+[**_food_supplies**](https://github.com/CIAT-DAPA/cwr_interdependence/wiki/3.1-Food-supplies): it contains the main inputs for doing an interchange analysis and create the inputs needed to do interdependence analysis for Food supplies. Its measurements are calories, fat, food weight and protein.
 
 [**_interactive**](): its content allow to create the JSON file used by link{web_app} using the outputs of [_food_supplies]() and [_production_systems]() to show the relation between regions in terms of each measurement.
 
