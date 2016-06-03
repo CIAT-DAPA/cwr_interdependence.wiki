@@ -1,4 +1,4 @@
-This repository has all the necessary tools and descriptions to reproduce the website on your local PC. Here is the organization:
+This repository has all the necessary tools and descriptions to analyze the data, produce circos diagrams, and reproduce the interactive website. Here is the organization:
 
 ## r_script
 
@@ -6,7 +6,7 @@ This folder contains all script files and data to generate the [data file](https
 
 ## web_app
 
-This is the website that allows visualization of the data
+This is the website that allows visualization of the data online
 
 ## wiki
 
