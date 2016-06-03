@@ -1,6 +1,6 @@
-Welcome to the interdependence wiki!
+Welcome to the 'Where our food crops come from' wiki!
 
-This project is developed by the CIAT ([Centro Internacional de Agricultura Tropical/International Center for Tropical Agriculture](http://ciat.cgiar.org/)) Crop Wild Relatives team 
+This work is by Colin K. Khoury, Harold A. Achicanoy, Carlos Navarro-Racines, Steven Sotelo and Andy Jarvis at the International Center for Tropical Agriculture (CIAT), and is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ## Index
 
