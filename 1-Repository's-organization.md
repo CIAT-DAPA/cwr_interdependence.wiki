@@ -6,8 +6,8 @@ This folder contains all script files and data to generate the [data file](https
 
 ## web_app
 
-This is the website that allows visualization of the data online
+This is the website that allows visualization of the data online.
 
 ## wiki
 
-This folder contains some files necessary for the wiki
+This folder contains some files necessary for the wiki.
