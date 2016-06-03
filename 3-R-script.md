@@ -1,1 +1,9 @@
-Through these folders you can run an interdependence analysis using flow's information related to calories, protein, fat and food weight. Flows have an origin and a destiny, in our case are 23 regions. Inside each flow, you can add more information about e.g. food composition in each flow.
+This folder contains R code used to identify primary regions of diversity. Each sub-folder corresponds to step by step process where we calculate interdependence in terms of food supplies and agricultural production through regions.
+
+The content of this folder as follow:
+
+[**_food_supplies**](): it contains the main inputs for doing an interchange analysis and create the inputs needed to do interdependence analysis for Food supplies. Its measurements are calories, fat, food weight and protein.
+
+[**_interactive**](): its content allow to create the JSON file used by link{web_app} using the outputs of [_food_supplies]() and [_production_systems]() to show the relation between regions in terms of each measurement.
+
+[**_production_systems**](): it contains the main inputs for doing an interchange analysis and create the inputs needed to do interdependence analysis for Production Systems. Its measurements are harvested area, production quantity and production value.
